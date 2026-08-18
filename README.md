@@ -56,7 +56,7 @@ node test.js
 
 ---
 
-## 🛠️ Architecture & Design Choices (Interview Write-Up)
+## 🛠️ Architecture & Design Choices
 
 ### 1. Response Schema & Provenance Envelope Design
 The brief requires wrapping every AI-generated/extracted field in a metadata envelope:
